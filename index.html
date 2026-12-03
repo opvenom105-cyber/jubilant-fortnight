@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10131c" />
+  <title>AI Video Studio</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brandmark">✦</div><div><strong>AI VIDEO STUDIO</strong><small>CREATIVE WORKSPACE</small></div></div>
+      <span class="status"><i></i> Studio workspace</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">YOUR CREATIVE WORKFLOW</p>
+      <h1>Turn an idea into a<br><span>cinematic video plan.</span></h1>
+      <p class="sub">Build a script, scene breakdown, visual prompts and publishing copy in one place.</p>
+    </section>
+    <section class="workspace">
+      <div class="panel input-panel">
+        <div class="panel-head"><div><span class="step">01</span><h2>Start with an idea</h2></div><span class="tag">1080p · 9:16</span></div>
+        <label for="topic">Video topic or idea</label>
+        <textarea id="topic" placeholder="Example: Why do birds sometimes gather around bright lights at night?"></textarea>
+        <div class="two">
+          <div><label for="duration">Duration</label><select id="duration"><option>30 seconds</option><option>45 seconds</option><option>60 seconds</option><option>90 seconds</option></select></div>
+          <div><label for="platform">Platform</label><select id="platform"><option>Instagram Reels</option><option>YouTube Shorts</option><option>Both</option></select></div>
+        </div>
+        <label for="tone">Visual style</label><input id="tone" value="Realistic cinematic, natural lighting, detailed environments" />
+        <button id="generate">Create video plan <span>→</span></button>
+        <p class="hint">This starter creates a production plan. Rendering a video requires a connected video-generation provider.</p>
+      </div>
+      <div class="panel output-panel">
+        <div class="panel-head"><div><span class="step">02</span><h2>Your production plan</h2></div><span class="tag muted">READY TO BUILD</span></div>
+        <div id="empty" class="empty"><div class="spark">✦</div><h3>Your storyboard appears here</h3><p>Enter a topic and create a plan to get a narration draft, scene prompts and social copy.</p></div>
+        <div id="result" hidden>
+          <div class="result-block"><div class="result-title">NARRATION SCRIPT <button class="copy" data-copy="script">Copy</button></div><pre id="script"></pre></div>
+          <div class="result-block"><div class="result-title">SCENE-BY-SCENE PROMPTS <button class="copy" data-copy="scenes">Copy</button></div><pre id="scenes"></pre></div>
+          <div class="result-block"><div class="result-title">TITLE & DESCRIPTION <button class="copy" data-copy="social">Copy</button></div><pre id="social"></pre></div>
+        </div>
+      </div>
+    </section>
+    <footer>AI Video Studio · 1080p target · Realistic cinematic · Vertical 9:16</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
